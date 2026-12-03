@@ -1,0 +1,9 @@
+{
+  "data_root": "data/generated",
+  "hfss_root": "data/hfss",
+  "checkpoint": "results/run_20261111_200006",
+  "dataset": "both",
+  "device": "auto",
+  "max_cases": 0,
+  "batch_size": 32
+}

@@ -1,0 +1,26 @@
+{
+  "data_dir": "data/generated",
+  "split_ratios": [
+    0.7,
+    0.2,
+    0.1
+  ],
+  "out_dir": "results",
+  "dataset_cache_dir": "cache/coefficients",
+  "grid_cache_dir": "cache/grids",
+  "model_channels": [
+    12,
+    18,
+    24
+  ],
+  "gamma": 15.0,
+  "cut_project_ridge": 0.0001,
+  "epochs": 10000,
+  "patience": 100,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 1e-06,
+  "seed": 123,
+  "batch_size": 32,
+  "device": "auto"
+}
